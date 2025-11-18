@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default;
+}
+@font-face {
+  font-family: "outlit";
+  src: url("./assets/fonts/Outfit/Outfit-VariableFont_wght.ttf")
+    format("truetype");
+  font-style: normal;
+}
+
+body {
+  font-family: "outlit", sans-serif;
+}
+
+@theme {
+  /* Custom CSS Variables */
+  --color-primary-color: #7bab43;
+  --color-secondary-color: #f3f8eba3;
+  --color-shade-grey:#F8F8F8;
+}
+
+.shadow-custom {
+  box-shadow: 0px 1px 2px -1px #0000001A, 0px 1px 3px 0px #0000001A !important;
+}
